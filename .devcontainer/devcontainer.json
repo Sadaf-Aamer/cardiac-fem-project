@@ -1,0 +1,9 @@
+{
+  "name": "fenicsx-pulse",
+  "image": "ghcr.io/finsberg/fenicsx-pulse:latest",
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-python.python", "ms-toolsai.jupyter"]
+    }
+  }
+}
