@@ -2,4 +2,6 @@ data/
 __pycache__/
 .ipynb_checkpoints/
 *.h5
-*.xdmf
+*.xdmfruns/
+geometry/
+*.bp
