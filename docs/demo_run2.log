@@ -1,0 +1,6 @@
+2026-10-14 08:04:02 [debug    ] Convert file geometry/lv_ellipsoid.msh to dolfin
+Info    : Reading 'geometry/lv_ellipsoid.msh'...
+Info    : 53 entities
+Info    : 771 nodes
+Info    : 4026 elements
+Info    : Done reading 'geometry/lv_ellipsoid.msh'
