@@ -1,0 +1,34 @@
+2026-10-19 12:42:11 [debug    ] Convert file geometry/lv_ellipsoid.msh to dolfin
+Info    : Reading 'geometry/lv_ellipsoid.msh'...
+Info    : 53 entities
+Info    : 771 nodes
+Info    : 4026 elements
+Info    : Done reading 'geometry/lv_ellipsoid.msh'
+mesh extent min: [-20.      -9.9938  -9.9938]  max: [5.     9.9938 9.9938]
+mesh_unit parameter: m
+cells: 2838
+rho: 1000.0 kilogram / meter ** 3 (1000.0 kilogram / meter ** 3)  alpha_m: 0.2  alpha_f: 0.4  dt: 0.001  eta: 0.0
+step    1 t=0.0010s wall=  1.20s max|u|=1.004e-08 rms|a|=2.131e-03 converged=True
+step    2 t=0.0020s wall=  0.57s max|u|=7.109e-08 rms|a|=7.983e-03 converged=True
+step    3 t=0.0030s wall=  1.10s max|u|=2.675e-07 rms|a|=1.713e-02 converged=True
+step    4 t=0.0040s wall=  1.10s max|u|=7.279e-07 rms|a|=2.964e-02 converged=True
+step    5 t=0.0050s wall=  1.11s max|u|=1.625e-06 rms|a|=4.544e-02 converged=True
+step    6 t=0.0060s wall=  1.11s max|u|=3.172e-06 rms|a|=6.446e-02 converged=True
+step    7 t=0.0070s wall=  1.11s max|u|=5.629e-06 rms|a|=8.664e-02 converged=True
+step    8 t=0.0080s wall=  1.10s max|u|=9.291e-06 rms|a|=1.119e-01 converged=True
+step    9 t=0.0090s wall=  1.10s max|u|=1.450e-05 rms|a|=1.401e-01 converged=True
+step   10 t=0.0100s wall=  1.10s max|u|=2.162e-05 rms|a|=1.711e-01 converged=True
+step   11 t=0.0110s wall=  1.10s max|u|=3.108e-05 rms|a|=2.049e-01 converged=True
+step   12 t=0.0120s wall=  1.11s max|u|=4.332e-05 rms|a|=2.412e-01 converged=True
+step   13 t=0.0130s wall=  1.11s max|u|=5.882e-05 rms|a|=2.800e-01 converged=True
+step   14 t=0.0140s wall=  1.10s max|u|=7.810e-05 rms|a|=3.211e-01 converged=True
+step   15 t=0.0150s wall=  1.11s max|u|=1.017e-04 rms|a|=3.642e-01 converged=True
+step   16 t=0.0160s wall=  1.10s max|u|=1.302e-04 rms|a|=4.093e-01 converged=True
+step   17 t=0.0170s wall=  1.10s max|u|=1.641e-04 rms|a|=4.562e-01 converged=True
+step   18 t=0.0180s wall=  1.10s max|u|=2.042e-04 rms|a|=5.046e-01 converged=True
+step   19 t=0.0190s wall=  1.11s max|u|=2.509e-04 rms|a|=5.544e-01 converged=True
+step   20 t=0.0200s wall=  1.10s max|u|=3.051e-04 rms|a|=6.054e-01 converged=True
+---- summary ----
+steps run: 20  total wall: 21.6 s
+mean wall/step excluding step 1: 1.08 s
+-> ~ 17.9 min per 1000 steps (one 1 s beat at 1 ms)
