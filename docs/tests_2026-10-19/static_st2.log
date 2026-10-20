@@ -1,0 +1,12 @@
+2026-10-20 09:07:49 [debug    ] Convert file geometry_s0.004/lv_ellipsoid.msh to dolfin
+Info    : Reading 'geometry_s0.004/lv_ellipsoid.msh'...
+Info    : 53 entities
+Info    : 764 nodes
+Info    : 3971 elements
+Info    : Done reading 'geometry_s0.004/lv_ellipsoid.msh'
+stiffness a (Pa): 4560.0  apex node: [-8.0000000e-02 -4.5446019e-18  6.9893576e-19]
+load 0: p=0.00 kPa Ta=0.00 kPa apex_ux=0.000 mm max|u|=0.000 mm wall=0.03s
+load 1: p=1.25 kPa Ta=1.25 kPa apex_ux=-2.080 mm max|u|=3.256 mm wall=5.53s
+load 2: p=2.50 kPa Ta=2.50 kPa apex_ux=-3.658 mm max|u|=4.631 mm wall=2.96s
+load 3: p=3.75 kPa Ta=3.75 kPa apex_ux=-4.703 mm max|u|=5.377 mm wall=5.42s
+load 4: p=5.00 kPa Ta=5.00 kPa apex_ux=-5.458 mm max|u|=5.871 mm wall=2.48s
