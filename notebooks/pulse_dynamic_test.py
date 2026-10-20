@@ -89,6 +89,11 @@ def ramp(t, vmax):
     return vmax * 0.5 * (1 - np.cos(np.pi * s))
 
 
+X = problem.u_space.tabulate_dof_coordinates()
+assert problem.u.x.array.size == 3 * len(X), 'unexpected dof layout'
+APEX = int(np.argmin(np.linalg.norm(X - np.array([-20.0 * SCALE, 0.0, 0.0]), axis=1)))
+print('apex node coords:', X[APEX], flush=True)
+apex = []
 rows = []
 for k in range(1, N_STEPS + 1):
     t = k * DT
@@ -100,6 +105,7 @@ for k in range(1, N_STEPS + 1):
     ok = True if ok is None else bool(ok)
     u = problem.u.x.array
     a = problem.a_old.x.array   # acceleration reconstructed by pulse after the step
+    apex.append((t, float(u[3 * APEX]), float(a[3 * APEX])))
     rows.append((t, wall, float(np.abs(u).max()), float(np.sqrt(np.mean(a**2))), ok))
     print(f"step {k:4d} t={t:.4f}s wall={wall:6.2f}s max|u|={rows[-1][2]:.3e} "
           f"rms|a|={rows[-1][3]:.3e} converged={ok}", flush=True)
@@ -115,3 +121,5 @@ if len(w) > 1:
     print("-> ~", round(w[1:].mean() * 1000 / 60, 1), "min per 1000 steps (one 1 s beat at 1 ms)")
 np.savetxt(os.environ.get("TAG", "dyn_test") + ".csv", np.array(rows, dtype=float),
            header="t,wall_s,max_u,rms_a,converged", delimiter=",")
+
+np.savetxt(os.environ.get("TAG", "dyn_test") + "_apex.csv", np.array(apex), header="t,ux_apex,ax_apex", delimiter=",")
