@@ -13,7 +13,8 @@ import os
 SCALE = float(os.environ.get("SCALE", "1"))
 import os
 T_RAMP = float(os.environ.get("RAMP", "0.05"))
-P_MAX, TA_MAX = 5.0, 5.0   # s, kPa, kPa (smooth cosine ramps)
+P_MAX, TA_MAX = 5.0, 5.0
+SHIFT = float(os.environ.get("LOAD_SHIFT", "0"))   # s, kPa, kPa (smooth cosine ramps)
 
 geo = cardiac_geometries.mesh.lv_ellipsoid(
     outdir=f"geometry_s{SCALE}", create_fibers=True, fiber_space="Quadrature_6",
@@ -91,8 +92,8 @@ def ramp(t, vmax):
 rows = []
 for k in range(1, N_STEPS + 1):
     t = k * DT
-    traction.assign(ramp(t, P_MAX))
-    Ta.assign(ramp(t, TA_MAX))
+    traction.assign(ramp(t - SHIFT * DT, P_MAX))
+    Ta.assign(ramp(t - SHIFT * DT, TA_MAX))
     t0 = time.perf_counter()
     ok = problem.solve()
     wall = time.perf_counter() - t0
