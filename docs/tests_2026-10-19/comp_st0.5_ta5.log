@@ -1,0 +1,29 @@
+2026-10-20 10:43:09 [debug    ] Convert file geometry_s0.004/lv_ellipsoid.msh to dolfin
+Info    : Reading 'geometry_s0.004/lv_ellipsoid.msh'...
+Info    : 53 entities
+Info    : 764 nodes
+Info    : 3971 elements
+Info    : Done reading 'geometry_s0.004/lv_ellipsoid.msh'
+stiffness a (Pa): 1140.0 Ta=5.0 kPa | same mesh object: True | unloaded volume 155.86 mL, analytic ellipsoid 159.50 mL
+p= 0.00 kPa V=  99.516 mL apex_ux= -2.734 mm converged=True wall=6.67s
+p= 0.25 kPa V= 102.116 mL apex_ux= -2.630 mm converged=True wall=1.43s
+p= 0.50 kPa V= 105.550 mL apex_ux= -2.552 mm converged=True wall=1.41s
+p= 0.75 kPa V= 110.470 mL apex_ux= -2.538 mm converged=True wall=2.34s
+p= 1.00 kPa V= 118.628 mL apex_ux= -2.700 mm converged=True wall=1.90s
+p= 1.25 kPa V= 136.877 mL apex_ux= -3.487 mm converged=True wall=2.37s
+p= 1.50 kPa V= 174.108 mL apex_ux= -5.359 mm converged=True wall=5.74s
+p= 1.75 kPa V= 201.659 mL apex_ux= -6.484 mm converged=True wall=6.31s
+p= 2.00 kPa V= 218.848 mL apex_ux= -7.096 mm converged=True wall=4.88s
+p= 2.25 kPa V= 230.675 mL apex_ux= -7.491 mm converged=True wall=3.96s
+p= 2.50 kPa V= 239.442 mL apex_ux= -7.771 mm converged=True wall=3.45s
+p= 2.75 kPa V= 246.302 mL apex_ux= -7.984 mm converged=True wall=5.89s
+p= 3.00 kPa V= 251.885 mL apex_ux= -8.154 mm converged=True wall=4.46s
+p= 3.25 kPa V= 256.565 mL apex_ux= -8.298 mm converged=True wall=2.97s
+p= 3.50 kPa V= 260.579 mL apex_ux= -8.423 mm converged=True wall=2.49s
+p= 3.75 kPa V= 264.083 mL apex_ux= -8.534 mm converged=True wall=1.99s
+p= 4.00 kPa V= 267.188 mL apex_ux= -8.634 mm converged=True wall=1.99s
+p= 4.25 kPa V= 269.971 mL apex_ux= -8.727 mm converged=True wall=2.51s
+p= 4.50 kPa V= 272.491 mL apex_ux= -8.813 mm converged=True wall=2.50s
+p= 4.75 kPa V= 274.792 mL apex_ux= -8.895 mm converged=True wall=2.50s
+p= 5.00 kPa V= 276.907 mL apex_ux= -8.972 mm converged=True wall=2.49s
+V0=99.52 mL, V(last)=276.91 mL, tangent compliance first/last: 10.40 / 8.46 mL/kPa

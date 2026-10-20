@@ -1,0 +1,49 @@
+2026-10-20 11:20:35 [debug    ] Convert file geometry_s0.004/lv_ellipsoid.msh to dolfin
+Info    : Reading 'geometry_s0.004/lv_ellipsoid.msh'...
+Info    : 53 entities
+Info    : 764 nodes
+Info    : 3971 elements
+Info    : Done reading 'geometry_s0.004/lv_ellipsoid.msh'
+stiffness a (Pa): 2280.0 Ta=2.5 kPa | same mesh object: True | unloaded volume 155.86 mL, analytic ellipsoid 159.50 mL
+p= 0.00 kPa V= 117.930 mL apex_ux= -2.300 mm converged=True wall=6.26s
+p= 0.12 kPa V= 121.141 mL apex_ux= -2.274 mm converged=True wall=1.44s
+p= 0.25 kPa V= 125.190 mL apex_ux= -2.270 mm converged=True wall=1.43s
+p= 0.38 kPa V= 130.489 mL apex_ux= -2.304 mm converged=True wall=1.44s
+p= 0.50 kPa V= 137.658 mL apex_ux= -2.387 mm converged=True wall=1.45s
+p= 0.62 kPa V= 147.343 mL apex_ux= -2.542 mm converged=True wall=1.95s
+p= 0.75 kPa V= 158.897 mL apex_ux= -2.814 mm converged=True wall=2.92s
+p= 0.88 kPa V= 170.627 mL apex_ux= -3.166 mm converged=True wall=2.45s
+p= 1.00 kPa V= 180.888 mL apex_ux= -3.499 mm converged=True wall=2.48s
+p= 1.12 kPa V= 189.628 mL apex_ux= -3.790 mm converged=True wall=2.48s
+p= 1.25 kPa V= 197.027 mL apex_ux= -4.042 mm converged=True wall=2.49s
+p= 1.38 kPa V= 203.322 mL apex_ux= -4.259 mm converged=True wall=2.48s
+p= 1.50 kPa V= 208.733 mL apex_ux= -4.449 mm converged=True wall=2.02s
+p= 1.62 kPa V= 213.440 mL apex_ux= -4.617 mm converged=True wall=2.02s
+p= 1.75 kPa V= 217.581 mL apex_ux= -4.768 mm converged=True wall=2.01s
+p= 1.88 kPa V= 221.263 mL apex_ux= -4.905 mm converged=True wall=2.00s
+p= 2.00 kPa V= 224.568 mL apex_ux= -5.031 mm converged=True wall=2.50s
+p= 2.12 kPa V= 227.561 mL apex_ux= -5.147 mm converged=True wall=2.52s
+p= 2.25 kPa V= 230.289 mL apex_ux= -5.256 mm converged=True wall=2.49s
+p= 2.38 kPa V= 232.794 mL apex_ux= -5.359 mm converged=True wall=2.51s
+p= 2.50 kPa V= 235.106 mL apex_ux= -5.455 mm converged=True wall=2.51s
+p= 2.62 kPa V= 237.252 mL apex_ux= -5.547 mm converged=True wall=3.03s
+p= 2.75 kPa V= 239.252 mL apex_ux= -5.635 mm converged=True wall=3.01s
+p= 2.88 kPa V= 241.124 mL apex_ux= -5.719 mm converged=True wall=3.50s
+p= 3.00 kPa V= 242.883 mL apex_ux= -5.799 mm converged=True wall=4.01s
+p= 3.12 kPa V= 244.541 mL apex_ux= -5.877 mm converged=True wall=3.99s
+p= 3.25 kPa V= 246.108 mL apex_ux= -5.952 mm converged=True wall=4.00s
+p= 3.38 kPa V= 247.594 mL apex_ux= -6.024 mm converged=True wall=4.01s
+p= 3.50 kPa V= 249.006 mL apex_ux= -6.095 mm converged=True wall=4.01s
+p= 3.62 kPa V= 250.351 mL apex_ux= -6.162 mm converged=True wall=4.10s
+p= 3.75 kPa V= 251.634 mL apex_ux= -6.228 mm converged=True wall=4.11s
+p= 3.88 kPa V= 252.861 mL apex_ux= -6.292 mm converged=True wall=3.60s
+p= 4.00 kPa V= 254.037 mL apex_ux= -6.354 mm converged=True wall=3.60s
+p= 4.12 kPa V= 255.166 mL apex_ux= -6.415 mm converged=True wall=3.60s
+p= 4.25 kPa V= 256.250 mL apex_ux= -6.474 mm converged=True wall=3.54s
+p= 4.38 kPa V= 257.294 mL apex_ux= -6.531 mm converged=True wall=3.51s
+p= 4.50 kPa V= 258.300 mL apex_ux= -6.587 mm converged=True wall=3.50s
+p= 4.62 kPa V= 259.270 mL apex_ux= -6.641 mm converged=True wall=3.49s
+p= 4.75 kPa V= 260.208 mL apex_ux= -6.695 mm converged=True wall=3.49s
+p= 4.88 kPa V= 261.114 mL apex_ux= -6.747 mm converged=True wall=3.02s
+p= 5.00 kPa V= 261.992 mL apex_ux= -6.797 mm converged=True wall=3.02s
+V0=117.93 mL, V(last)=261.99 mL, tangent compliance first/last: 25.69 / 7.02 mL/kPa
