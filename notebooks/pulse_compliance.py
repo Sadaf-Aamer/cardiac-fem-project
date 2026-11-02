@@ -18,8 +18,9 @@ geo = cardiac_geometries.mesh.lv_ellipsoid(
 )
 geometry = pulse.HeartGeometry.from_cardiac_geometries(geo, metadata={"quadrature_degree": 6})
 mp = pulse.HolzapfelOgden.transversely_isotropic_parameters()
+SF = {"a": float(os.environ.get("STIFF_A", STIFF)), "a_f": float(os.environ.get("STIFF_AF", STIFF))}
 for k in ("a", "a_f"):
-    mp[k] = pulse.Variable(mp[k].value * STIFF, "kPa")
+    mp[k] = pulse.Variable(mp[k].value * SF[k], "kPa")
 material = pulse.HolzapfelOgden(f0=geo.f0, s0=geo.s0, **mp)
 Ta = pulse.Variable(dolfinx.fem.Constant(geometry.mesh, dolfinx.default_scalar_type(0.0)), "kPa")
 model = pulse.CardiacModel(material=material, active=pulse.ActiveStress(geo.f0, activation=Ta),
@@ -60,9 +61,11 @@ print(f"stiffness a (Pa): {mp['a'].to_base_units()} Ta={TA_VAL} kPa | same mesh 
       f"| unloaded volume {volume_ml():.2f} mL, analytic ellipsoid {v_an:.2f} mL", flush=True)
 
 rows = []
-Ta.assign(TA_VAL)
+COUPLED = os.environ.get("COUPLED", "0") == "1"
+if not COUPLED: Ta.assign(TA_VAL)
 for p in np.linspace(0.0, P_MAX, N_STEPS + 1):
     traction.assign(p)
+    if COUPLED: Ta.assign(TA_VAL * p / P_MAX)
     t0 = time.perf_counter()
     try:
         ok = problem.solve()

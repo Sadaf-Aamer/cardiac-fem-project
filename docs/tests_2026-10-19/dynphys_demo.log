@@ -1,0 +1,116 @@
+2026-11-02 13:51:53 [debug    ] Convert file geometry_s0.0032/lv_ellipsoid.msh to dolfin
+Info    : Reading 'geometry_s0.0032/lv_ellipsoid.msh'...
+Info    : 53 entities
+Info    : 767 nodes
+Info    : 3991 elements
+Info    : Done reading 'geometry_s0.0032/lv_ellipsoid.msh'
+stiffness a (Pa): 2280.0  a_f (Pa): 1685.0  ramp (s): 0.05
+mesh extent min: [-0.064 -0.032 -0.032]  max: [0.016 0.032 0.032]
+mesh_unit parameter: m
+cells: 2801
+rho: 1000.0 kilogram / meter ** 3 (1000.0 kilogram / meter ** 3)  alpha_m: 0.2  alpha_f: 0.4  dt: 0.001  eta: 100.0
+apex node coords: [-6.40000000e-02 -4.57243328e-18 -1.50128523e-19]
+step    1 t=0.0010s wall=  1.23s max|u|=1.768e-06 rms|a|=8.395e-01 converged=True
+step    2 t=0.0020s wall=  1.12s max|u|=1.030e-05 rms|a|=2.255e+00 converged=True
+step    3 t=0.0030s wall=  1.14s max|u|=3.198e-05 rms|a|=3.710e+00 converged=True
+step    4 t=0.0040s wall=  1.12s max|u|=7.312e-05 rms|a|=5.405e+00 converged=True
+step    5 t=0.0050s wall=  1.12s max|u|=1.399e-04 rms|a|=7.175e+00 converged=True
+step    6 t=0.0060s wall=  1.12s max|u|=2.381e-04 rms|a|=9.000e+00 converged=True
+step    7 t=0.0070s wall=  1.66s max|u|=3.731e-04 rms|a|=1.080e+01 converged=True
+step    8 t=0.0080s wall=  1.66s max|u|=5.520e-04 rms|a|=1.252e+01 converged=True
+step    9 t=0.0090s wall=  1.65s max|u|=7.790e-04 rms|a|=1.407e+01 converged=True
+step   10 t=0.0100s wall=  1.67s max|u|=1.054e-03 rms|a|=1.539e+01 converged=True
+step   11 t=0.0110s wall=  1.67s max|u|=1.376e-03 rms|a|=1.644e+01 converged=True
+step   12 t=0.0120s wall=  1.65s max|u|=1.739e-03 rms|a|=1.722e+01 converged=True
+step   13 t=0.0130s wall=  1.66s max|u|=2.134e-03 rms|a|=1.778e+01 converged=True
+step   14 t=0.0140s wall=  1.66s max|u|=2.568e-03 rms|a|=1.809e+01 converged=True
+step   15 t=0.0150s wall=  1.66s max|u|=3.038e-03 rms|a|=1.799e+01 converged=True
+step   16 t=0.0160s wall=  1.67s max|u|=3.516e-03 rms|a|=1.734e+01 converged=True
+step   17 t=0.0170s wall=  1.67s max|u|=3.991e-03 rms|a|=1.622e+01 converged=True
+step   18 t=0.0180s wall=  1.67s max|u|=4.493e-03 rms|a|=1.477e+01 converged=True
+step   19 t=0.0190s wall=  1.66s max|u|=5.062e-03 rms|a|=1.315e+01 converged=True
+step   20 t=0.0200s wall=  1.67s max|u|=5.622e-03 rms|a|=1.160e+01 converged=True
+step   21 t=0.0210s wall=  1.66s max|u|=6.163e-03 rms|a|=1.055e+01 converged=True
+step   22 t=0.0220s wall=  1.67s max|u|=6.680e-03 rms|a|=1.054e+01 converged=True
+step   23 t=0.0230s wall=  1.67s max|u|=7.165e-03 rms|a|=1.189e+01 converged=True
+step   24 t=0.0240s wall=  1.66s max|u|=7.623e-03 rms|a|=1.439e+01 converged=True
+step   25 t=0.0250s wall=  1.67s max|u|=8.122e-03 rms|a|=1.762e+01 converged=True
+step   26 t=0.0260s wall=  1.67s max|u|=8.568e-03 rms|a|=2.118e+01 converged=True
+step   27 t=0.0270s wall=  1.67s max|u|=8.954e-03 rms|a|=2.471e+01 converged=True
+step   28 t=0.0280s wall=  1.67s max|u|=9.277e-03 rms|a|=2.784e+01 converged=True
+step   29 t=0.0290s wall=  1.66s max|u|=9.533e-03 rms|a|=3.019e+01 converged=True
+step   30 t=0.0300s wall=  1.13s max|u|=9.720e-03 rms|a|=3.139e+01 converged=True
+step   31 t=0.0310s wall=  1.12s max|u|=9.841e-03 rms|a|=3.116e+01 converged=True
+step   32 t=0.0320s wall=  1.13s max|u|=9.899e-03 rms|a|=2.936e+01 converged=True
+step   33 t=0.0330s wall=  1.12s max|u|=9.900e-03 rms|a|=2.603e+01 converged=True
+step   34 t=0.0340s wall=  1.12s max|u|=9.854e-03 rms|a|=2.145e+01 converged=True
+step   35 t=0.0350s wall=  1.13s max|u|=9.771e-03 rms|a|=1.610e+01 converged=True
+step   36 t=0.0360s wall=  1.11s max|u|=9.663e-03 rms|a|=1.068e+01 converged=True
+step   37 t=0.0370s wall=  1.13s max|u|=9.544e-03 rms|a|=6.472e+00 converged=True
+step   38 t=0.0380s wall=  1.15s max|u|=9.425e-03 rms|a|=6.083e+00 converged=True
+step   39 t=0.0390s wall=  1.12s max|u|=9.317e-03 rms|a|=8.797e+00 converged=True
+step   40 t=0.0400s wall=  1.12s max|u|=9.230e-03 rms|a|=1.163e+01 converged=True
+step   41 t=0.0410s wall=  1.12s max|u|=9.169e-03 rms|a|=1.364e+01 converged=True
+step   42 t=0.0420s wall=  1.13s max|u|=9.138e-03 rms|a|=1.466e+01 converged=True
+step   43 t=0.0430s wall=  1.12s max|u|=9.139e-03 rms|a|=1.475e+01 converged=True
+step   44 t=0.0440s wall=  1.12s max|u|=9.169e-03 rms|a|=1.410e+01 converged=True
+step   45 t=0.0450s wall=  1.13s max|u|=9.224e-03 rms|a|=1.299e+01 converged=True
+step   46 t=0.0460s wall=  1.13s max|u|=9.298e-03 rms|a|=1.179e+01 converged=True
+step   47 t=0.0470s wall=  1.13s max|u|=9.383e-03 rms|a|=1.086e+01 converged=True
+step   48 t=0.0480s wall=  1.12s max|u|=9.473e-03 rms|a|=1.045e+01 converged=True
+step   49 t=0.0490s wall=  1.12s max|u|=9.560e-03 rms|a|=1.058e+01 converged=True
+step   50 t=0.0500s wall=  1.12s max|u|=9.636e-03 rms|a|=1.095e+01 converged=True
+step   51 t=0.0510s wall=  1.11s max|u|=9.698e-03 rms|a|=1.112e+01 converged=True
+step   52 t=0.0520s wall=  1.11s max|u|=9.741e-03 rms|a|=1.086e+01 converged=True
+step   53 t=0.0530s wall=  1.12s max|u|=9.765e-03 rms|a|=1.008e+01 converged=True
+step   54 t=0.0540s wall=  1.13s max|u|=9.770e-03 rms|a|=8.756e+00 converged=True
+step   55 t=0.0550s wall=  1.12s max|u|=9.759e-03 rms|a|=7.015e+00 converged=True
+step   56 t=0.0560s wall=  1.12s max|u|=9.733e-03 rms|a|=5.051e+00 converged=True
+step   57 t=0.0570s wall=  1.12s max|u|=9.698e-03 rms|a|=3.200e+00 converged=True
+step   58 t=0.0580s wall=  1.12s max|u|=9.657e-03 rms|a|=2.253e+00 converged=True
+step   59 t=0.0590s wall=  1.12s max|u|=9.615e-03 rms|a|=2.934e+00 converged=True
+step   60 t=0.0600s wall=  1.12s max|u|=9.575e-03 rms|a|=4.170e+00 converged=True
+step   61 t=0.0610s wall=  1.12s max|u|=9.542e-03 rms|a|=5.222e+00 converged=True
+step   62 t=0.0620s wall=  1.12s max|u|=9.517e-03 rms|a|=5.892e+00 converged=True
+step   63 t=0.0630s wall=  1.13s max|u|=9.503e-03 rms|a|=6.135e+00 converged=True
+step   64 t=0.0640s wall=  1.14s max|u|=9.499e-03 rms|a|=5.968e+00 converged=True
+step   65 t=0.0650s wall=  1.12s max|u|=9.506e-03 rms|a|=5.445e+00 converged=True
+step   66 t=0.0660s wall=  1.13s max|u|=9.520e-03 rms|a|=4.648e+00 converged=True
+step   67 t=0.0670s wall=  1.13s max|u|=9.542e-03 rms|a|=3.681e+00 converged=True
+step   68 t=0.0680s wall=  1.13s max|u|=9.568e-03 rms|a|=2.674e+00 converged=True
+step   69 t=0.0690s wall=  1.13s max|u|=9.596e-03 rms|a|=1.820e+00 converged=True
+step   70 t=0.0700s wall=  1.12s max|u|=9.624e-03 rms|a|=1.443e+00 converged=True
+step   71 t=0.0710s wall=  1.13s max|u|=9.649e-03 rms|a|=1.690e+00 converged=True
+step   72 t=0.0720s wall=  1.14s max|u|=9.670e-03 rms|a|=2.161e+00 converged=True
+step   73 t=0.0730s wall=  1.13s max|u|=9.686e-03 rms|a|=2.562e+00 converged=True
+step   74 t=0.0740s wall=  1.12s max|u|=9.696e-03 rms|a|=2.803e+00 converged=True
+step   75 t=0.0750s wall=  1.12s max|u|=9.700e-03 rms|a|=2.873e+00 converged=True
+step   76 t=0.0760s wall=  1.12s max|u|=9.700e-03 rms|a|=2.796e+00 converged=True
+step   77 t=0.0770s wall=  1.13s max|u|=9.695e-03 rms|a|=2.614e+00 converged=True
+step   78 t=0.0780s wall=  1.11s max|u|=9.688e-03 rms|a|=2.381e+00 converged=True
+step   79 t=0.0790s wall=  1.12s max|u|=9.678e-03 rms|a|=2.146e+00 converged=True
+step   80 t=0.0800s wall=  1.11s max|u|=9.668e-03 rms|a|=1.950e+00 converged=True
+step   81 t=0.0810s wall=  1.12s max|u|=9.659e-03 rms|a|=1.806e+00 converged=True
+step   82 t=0.0820s wall=  1.13s max|u|=9.652e-03 rms|a|=1.704e+00 converged=True
+step   83 t=0.0830s wall=  1.12s max|u|=9.647e-03 rms|a|=1.614e+00 converged=True
+step   84 t=0.0840s wall=  1.12s max|u|=9.646e-03 rms|a|=1.510e+00 converged=True
+step   85 t=0.0850s wall=  1.11s max|u|=9.647e-03 rms|a|=1.380e+00 converged=True
+step   86 t=0.0860s wall=  1.12s max|u|=9.652e-03 rms|a|=1.224e+00 converged=True
+step   87 t=0.0870s wall=  1.12s max|u|=9.659e-03 rms|a|=1.062e+00 converged=True
+step   88 t=0.0880s wall=  1.12s max|u|=9.669e-03 rms|a|=9.290e-01 converged=True
+step   89 t=0.0890s wall=  1.13s max|u|=9.681e-03 rms|a|=8.625e-01 converged=True
+step   90 t=0.0900s wall=  1.13s max|u|=9.694e-03 rms|a|=8.779e-01 converged=True
+step   91 t=0.0910s wall=  1.13s max|u|=9.707e-03 rms|a|=9.496e-01 converged=True
+step   92 t=0.0920s wall=  1.14s max|u|=9.720e-03 rms|a|=1.034e+00 converged=True
+step   93 t=0.0930s wall=  1.12s max|u|=9.732e-03 rms|a|=1.096e+00 converged=True
+step   94 t=0.0940s wall=  1.12s max|u|=9.743e-03 rms|a|=1.115e+00 converged=True
+step   95 t=0.0950s wall=  1.13s max|u|=9.752e-03 rms|a|=1.081e+00 converged=True
+step   96 t=0.0960s wall=  1.12s max|u|=9.760e-03 rms|a|=9.958e-01 converged=True
+step   97 t=0.0970s wall=  1.13s max|u|=9.766e-03 rms|a|=8.650e-01 converged=True
+step   98 t=0.0980s wall=  1.12s max|u|=9.771e-03 rms|a|=6.997e-01 converged=True
+step   99 t=0.0990s wall=  1.12s max|u|=9.775e-03 rms|a|=5.144e-01 converged=True
+step  100 t=0.1000s wall=  1.13s max|u|=9.778e-03 rms|a|=3.278e-01 converged=True
+---- summary ----
+steps run: 100  total wall: 124.9 s
+mean wall/step excluding step 1: 1.25 s
+-> ~ 20.8 min per 1000 steps (one 1 s beat at 1 ms)

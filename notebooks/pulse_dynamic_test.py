@@ -13,7 +13,7 @@ import os
 SCALE = float(os.environ.get("SCALE", "1"))
 import os
 T_RAMP = float(os.environ.get("RAMP", "0.05"))
-P_MAX, TA_MAX = 5.0, 5.0
+P_MAX = float(os.environ.get("PMAX", "5.0")); TA_MAX = float(os.environ.get("TAMAX", "5.0"))
 SHIFT = float(os.environ.get("LOAD_SHIFT", "0"))   # s, kPa, kPa (smooth cosine ramps)
 
 geo = cardiac_geometries.mesh.lv_ellipsoid(
@@ -25,8 +25,9 @@ geometry = pulse.HeartGeometry.from_cardiac_geometries(geo, metadata={"quadratur
 
 material_params = pulse.HolzapfelOgden.transversely_isotropic_parameters()
 STIFF = float(os.environ.get("STIFF", "1"))
+SFD = {"a": float(os.environ.get("STIFF_A", STIFF)), "a_f": float(os.environ.get("STIFF_AF", STIFF))}
 for _k in ("a", "a_f"):
-    material_params[_k] = pulse.Variable(material_params[_k].value * STIFF, "kPa")
+    material_params[_k] = pulse.Variable(material_params[_k].value * SFD.get(_k, STIFF), "kPa")
 print("stiffness a (Pa):", material_params["a"].to_base_units(), " a_f (Pa):", material_params["a_f"].to_base_units(), " ramp (s):", T_RAMP, flush=True)
 material = pulse.HolzapfelOgden(f0=geo.f0, s0=geo.s0, **material_params)
 
