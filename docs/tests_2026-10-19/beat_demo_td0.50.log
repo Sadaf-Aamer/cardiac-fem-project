@@ -1,0 +1,47 @@
+nohup: ignoring input
+2026-11-03 04:56:31 [debug    ] Convert file geometry_s0.0032/lv_ellipsoid.msh to dolfin
+Info    : Reading 'geometry_s0.0032/lv_ellipsoid.msh'...
+Info    : 53 entities
+Info    : 767 nodes
+Info    : 3991 elements
+Info    : Done reading 'geometry_s0.0032/lv_ellipsoid.msh'
+apex node: [-6.40000000e-02 -4.57243328e-18 -1.50128523e-19] | a (Pa): 2280.0  a_f (Pa): 1685.0 | eta: 100.0  dt: 0.001  Ta_max: 65.0  Wk C/Rp/Zc: 1.125095633128816e-08 133322000.00000001 6666100.0
+t=0.001 phase=PRELOAD V=  72.33 mL P=   0.1 mmHg Pc=  80.0 Q=    0.0 mL/s Ta=  0.0 ux= -0.000 mm a=   -0.24 wall=1.31s halved=0
+t=0.025 phase=PRELOAD V=  75.50 mL P=   1.3 mmHg Pc=  80.0 Q=    0.0 mL/s Ta=  0.0 ux= -0.040 mm a=   -0.21 wall=1.25s halved=0
+t=0.050 phase=PRELOAD V=  82.14 mL P=   2.7 mmHg Pc=  80.0 Q=    0.0 mL/s Ta=  0.0 ux= -0.232 mm a=   -0.56 wall=1.21s halved=0
+t=0.075 phase=PRELOAD V=  88.74 mL P=   4.0 mmHg Pc=  80.0 Q=    0.0 mL/s Ta=  0.0 ux= -0.732 mm a=   -0.20 wall=1.24s halved=0
+t=0.100 phase=PRELOAD V=  93.79 mL P=   5.3 mmHg Pc=  80.0 Q=    0.0 mL/s Ta=  0.0 ux= -1.345 mm a=    0.31 wall=1.26s halved=0
+t=0.125 phase=PRELOAD V=  97.55 mL P=   6.7 mmHg Pc=  80.0 Q=    0.0 mL/s Ta=  0.0 ux= -1.802 mm a=    0.22 wall=1.22s halved=0
+t=0.150 phase=PRELOAD V= 100.53 mL P=   8.0 mmHg Pc=  80.0 Q=    0.0 mL/s Ta=  0.0 ux= -2.128 mm a=    0.03 wall=1.23s halved=0
+t=0.175 phase=PRELOAD V= 100.91 mL P=   8.0 mmHg Pc=  80.0 Q=    0.0 mL/s Ta=  0.0 ux= -2.273 mm a=    0.36 wall=0.65s halved=0
+t=0.200 phase=PRELOAD V= 100.90 mL P=   8.0 mmHg Pc=  80.0 Q=    0.0 mL/s Ta=  0.0 ux= -2.225 mm a=   -0.13 wall=0.65s halved=0
+t=0.225 phase=PRELOAD V= 100.90 mL P=   8.0 mmHg Pc=  80.0 Q=    0.0 mL/s Ta=  0.0 ux= -2.223 mm a=   -0.01 wall=0.67s halved=0
+t=0.250 phase=PRELOAD V= 100.90 mL P=   8.0 mmHg Pc=  80.0 Q=    0.0 mL/s Ta=  0.0 ux= -2.232 mm a=    0.03 wall=0.64s halved=0
+t=0.251 phase=ISOVOLUMIC_CONTRACTION V= 100.90 mL P=   8.0 mmHg Pc=  80.0 Q=    0.0 mL/s Ta=  0.0 ux= -2.232 mm a=   -0.06 wall=0.64s halved=0
+t=0.275 phase=ISOVOLUMIC_CONTRACTION V= 100.90 mL P=  11.5 mmHg Pc=  80.0 Q=    0.0 mL/s Ta=  1.6 ux= -2.749 mm a=   -3.91 wall=1.24s halved=0
+t=0.300 phase=ISOVOLUMIC_CONTRACTION V= 100.90 mL P=  21.9 mmHg Pc=  80.0 Q=    0.0 mL/s Ta=  6.2 ux= -5.049 mm a=    1.75 wall=1.21s halved=0
+t=0.325 phase=ISOVOLUMIC_CONTRACTION V= 100.90 mL P=  38.5 mmHg Pc=  80.0 Q=    0.0 mL/s Ta= 13.4 ux= -6.561 mm a=    1.74 wall=1.20s halved=0
+t=0.350 phase=ISOVOLUMIC_CONTRACTION V= 100.90 mL P=  59.0 mmHg Pc=  80.0 Q=    0.0 mL/s Ta= 22.5 ux= -7.051 mm a=    0.41 wall=1.27s halved=0
+t=0.375 phase=EJECTION V= 100.88 mL P=  81.0 mmHg Pc=  80.0 Q=   20.3 mL/s Ta= 32.5 ux= -7.375 mm a=    1.20 wall=1.19s halved=0
+t=0.400 phase=EJECTION V=  95.81 mL P=  98.6 mmHg Pc=  82.0 Q=  332.7 mL/s Ta= 42.5 ux= -7.308 mm a=    1.07 wall=1.19s halved=0
+t=0.425 phase=EJECTION V=  85.35 mL P= 111.5 mmHg Pc=  87.6 Q=  479.8 mL/s Ta= 51.6 ux= -6.581 mm a=    0.99 wall=1.18s halved=0
+t=0.450 phase=EJECTION V=  72.44 mL P= 121.6 mmHg Pc=  94.6 Q=  538.8 mL/s Ta= 58.8 ux= -5.303 mm a=    0.83 wall=1.18s halved=0
+t=0.475 phase=EJECTION V=  59.04 mL P= 127.7 mmHg Pc= 101.9 Q=  515.6 mL/s Ta= 63.4 ux= -3.549 mm a=    0.09 wall=1.17s halved=0
+t=0.500 phase=EJECTION V=  48.51 mL P= 121.4 mmHg Pc= 107.2 Q=  284.6 mL/s Ta= 65.0 ux= -1.924 mm a=   -3.03 wall=1.18s halved=0
+t=0.525 phase=EJECTION V=  45.49 mL P= 108.2 mmHg Pc= 107.4 Q=   15.9 mL/s Ta= 63.4 ux= -1.583 mm a=   -0.27 wall=1.15s halved=0
+t=0.530 phase=ISOVOLUMIC_RELAXATION V=  45.48 mL P= 106.6 mmHg Pc= 107.1 Q=    0.0 mL/s Ta= 62.7 ux= -1.575 mm a=   -0.11 wall=1.16s halved=0
+t=0.550 phase=ISOVOLUMIC_RELAXATION V=  45.48 mL P=  98.4 mmHg Pc= 105.7 Q=    0.0 mL/s Ta= 58.8 ux= -1.612 mm a=    0.20 wall=1.15s halved=0
+t=0.575 phase=ISOVOLUMIC_RELAXATION V=  45.48 mL P=  83.1 mmHg Pc= 103.9 Q=    0.0 mL/s Ta= 51.6 ux= -1.658 mm a=    0.02 wall=1.15s halved=0
+t=0.600 phase=ISOVOLUMIC_RELAXATION V=  45.48 mL P=  64.0 mmHg Pc= 102.2 Q=    0.0 mL/s Ta= 42.5 ux= -1.731 mm a=   -0.07 wall=1.18s halved=0
+t=0.625 phase=ISOVOLUMIC_RELAXATION V=  45.48 mL P=  43.0 mmHg Pc= 100.5 Q=    0.0 mL/s Ta= 32.5 ux= -1.833 mm a=   -0.05 wall=1.15s halved=0
+t=0.650 phase=ISOVOLUMIC_RELAXATION V=  45.48 mL P=  22.3 mmHg Pc=  98.8 Q=    0.0 mL/s Ta= 22.5 ux= -1.960 mm a=   -0.03 wall=1.15s halved=0
+t=0.671 phase=FILLING V=  45.58 mL P=  10.2 mmHg Pc=  97.5 Q=    0.0 mL/s Ta= 14.7 ux= -2.082 mm a=   -5.05 wall=1.16s halved=0
+t=0.675 phase=FILLING V=  45.98 mL P=   7.9 mmHg Pc=  97.2 Q=    0.0 mL/s Ta= 13.4 ux= -2.091 mm a=   -6.36 wall=1.16s halved=0
+t=0.700 phase=FILLING V=  48.48 mL P=  -0.0 mmHg Pc=  95.6 Q=    0.0 mL/s Ta=  6.2 ux= -2.006 mm a=    0.06 wall=1.16s halved=0
+t=0.725 phase=FILLING V=  50.98 mL P=  -5.1 mmHg Pc=  94.0 Q=    0.0 mL/s Ta=  1.6 ux= -1.814 mm a=    0.90 wall=1.21s halved=0
+t=0.750 phase=FILLING V=  53.48 mL P=  -5.7 mmHg Pc=  92.5 Q=    0.0 mL/s Ta=  0.0 ux= -1.165 mm a=   -0.45 wall=1.21s halved=0
+t=0.775 phase=FILLING V=  55.98 mL P=  -3.9 mmHg Pc=  90.9 Q=    0.0 mL/s Ta=  0.0 ux= -0.639 mm a=   -0.70 wall=1.18s halved=0
+t=0.800 phase=FILLING V=  58.48 mL P=  -2.7 mmHg Pc=  89.4 Q=    0.0 mL/s Ta=  0.0 ux= -0.500 mm a=   -0.10 wall=1.16s halved=0
+t=0.825 phase=FILLING V=  60.98 mL P=  -1.8 mmHg Pc=  88.0 Q=    0.0 mL/s Ta=  0.0 ux= -0.450 mm a=    0.05 wall=1.15s halved=0
+t=0.850 phase=FILLING V=  63.48 mL P=  -1.1 mmHg Pc=  86.5 Q=    0.0 mL/s Ta=  0.0 ux= -0.378 mm a=   -0.01 wall=1.16s halved=0
+steps run: 850 of 850 | halved steps: 0 | mean wall/step excl. first: 1.13 s
