@@ -17,6 +17,7 @@ STIFF_AF = float(os.environ.get("STIFF_AF", "1"))
 TAG = os.environ.get("TAG", "beat")
 TA_MAX = float(os.environ.get("TA_MAX", "65"))          # kPa (my choice)
 TD = float(os.environ.get("TD", "0.40"))                # s, duration of the active-tension pulse (my choice)
+SHAPE = float(os.environ.get("SHAPE", "1.0"))   # Ta rise-shape exponent, 1 = symmetric sin^2 (my choice)
 MMHG, ML = 133.322, 1e-6
 EDP = float(os.environ.get("EDP_MMHG", "8")) * MMHG               # Pa
 PAO = float(os.environ.get("PAO_MMHG", "80")) * MMHG              # initial arterial pressure, Pa
@@ -87,7 +88,7 @@ print("apex node:", Xd[APEX], "| a (Pa):", mp["a"].to_base_units(), " a_f (Pa):"
 
 def Ta_of(t):
     tau = t - T_ED
-    return TA_MAX * np.sin(np.pi * tau / TD) ** 2 if 0.0 < tau < TD else 0.0
+    return TA_MAX * np.sin(np.pi * (tau / TD) ** SHAPE) ** 2 if 0.0 < tau < TD else 0.0
 
 rows, last_phase = [], None
 n = int(round(T_END / DT))

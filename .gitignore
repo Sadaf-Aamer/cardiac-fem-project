@@ -8,3 +8,5 @@ geometry/
 runs/
 geometry/
 *.bp
+
+*.bak
