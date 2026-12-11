@@ -37,25 +37,37 @@ def make_data(y, TG, noise, rng, g, tau):
     return ys + sigma * w / w.std(), sigma
 
 
-def fit_one(em, TG, yd, sigma, rng, n_starts, gain_bounds, shift_s):
+def fit_one(em, TG, yd, sigma, rng, n_starts, gain_bounds, shift_s, known=None):
+    """known: {input index: true unit value} held fixed (not fitted). Returns (result, free parameter indices, full parameter vector)."""
+    known = known or {}
     use_shift = shift_s > 0
     P = D + 1 + int(use_shift)
-    lo = np.r_[np.zeros(D), np.log(gain_bounds[0]), [-shift_s] if use_shift else []]
-    hi = np.r_[np.ones(D), np.log(gain_bounds[1]), [shift_s] if use_shift else []]
+    free = np.array([j for j in range(P) if j not in known])
+    lo_all = np.r_[np.zeros(D), np.log(gain_bounds[0]), [-shift_s] if use_shift else []]
+    hi_all = np.r_[np.ones(D), np.log(gain_bounds[1]), [shift_s] if use_shift else []]
+    base = np.zeros(P)
+    for j, v in known.items():
+        base[j] = v
 
-    def model(p):
+    def full(pf):
+        p = base.copy(); p[free] = pf
+        return p
+
+    def model(pf):
+        p = full(pf)
         y = np.exp(p[D]) * em.predict(p[:D])[0]
         return shifted(y, TG, p[D + 1]) if use_shift else y
-    res = lambda p: (yd - model(p)) / sigma
+    res = lambda pf: (yd - model(pf)) / sigma
 
-    starts = qmc.Sobol(D, scramble=True, seed=int(rng.integers(1 << 30))).random(n_starts)
+    nin = int(np.sum(free < D))                                        # free inputs (the rest of `free` is gain / shift)
+    starts = qmc.Sobol(max(nin, 1), scramble=True, seed=int(rng.integers(1 << 30))).random(n_starts)
     best = None
     for u0 in starts:
-        p0 = np.r_[u0, 0.0, [0.0] if use_shift else []]
-        r = least_squares(res, p0, bounds=(lo, hi), diff_step=1e-3, max_nfev=60)
+        p0 = np.r_[u0[:nin], 0.0, [0.0] if use_shift else []]
+        r = least_squares(res, p0, bounds=(lo_all[free], hi_all[free]), diff_step=1e-3, max_nfev=60)
         if best is None or r.cost < best.cost:
             best = r
-    return best
+    return best, free, full(best.x)
 
 
 def laplace(J, n_eff, n):
@@ -82,6 +94,7 @@ def main():
     ap.add_argument("--model", choices=["gp", "quad"], default="gp")
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--fig", default=None)
+    ap.add_argument("--known", nargs="*", default=[], choices=NAMES, help="inputs treated as measured: held at their true value, not fitted (e.g. --known TD)")
     ap.add_argument("--tw-ms", type=float, default=100.0, help="analysis window after systole onset, ms")
     ap.add_argument("--band", type=float, nargs=2, default=None, help="optional band-pass low high (Hz); default none")
     a = ap.parse_args()
@@ -99,9 +112,13 @@ def main():
                 g = np.exp(rng.uniform(np.log(gmin), np.log(gmax)))
                 tau = rng.uniform(-shift_s, shift_s) if shift_s > 0 else 0.0
                 yd, sigma = make_data(Y[i], TG, a.noise, rng, g, tau)
-                r = fit_one(em, TG, yd, sigma, rng, a.starts, (gmin / 2, gmax * 2), shift_s)
-                sd, cond, weak = laplace(r.jac, n_eff, len(TG))
-                rows.append((U[i], r.x[:D], sd[:D], np.log(g), r.x[D], sd[D], cond, weak))
+                known = {NAMES.index(k): U[i][NAMES.index(k)] for k in a.known}
+                r, free, pfull = fit_one(em, TG, yd, sigma, rng, a.starts, (gmin / 2, gmax * 2), shift_s, known)
+                sd_f, cond, weak_f = laplace(r.jac, n_eff, len(TG))
+                P = D + 1 + int(shift_s > 0)
+                sd_all = np.zeros(P); sd_all[free] = sd_f
+                weak = np.zeros(P); weak[free] = weak_f
+                rows.append((U[i], pfull[:D], sd_all[:D], np.log(g), pfull[D], sd_all[D], cond, weak))
         print(f"  ... {len(rows)} inversions done", flush=True)
 
     ut = np.array([r[0] for r in rows]); uh = np.array([r[1] for r in rows]); sd = np.array([r[2] for r in rows])
@@ -111,10 +128,13 @@ def main():
     xt, xh = from_unit(ut), from_unit(uh)
 
     print(f"\n{len(rows)} inversions ({n} runs x {a.nrep} noise draws), noise {a.noise*100:.0f}% of peak, "
-          f"unknown gain {gmin}-{gmax}x{', unknown shift +/-%g ms' % a.shift_ms if shift_s > 0 else ''}")
+          f"unknown gain {gmin}-{gmax}x{', unknown shift +/-%g ms' % a.shift_ms if shift_s > 0 else ''}"
+          f"{'; KNOWN (not fitted): ' + ', '.join(a.known) if a.known else ''}")
     print("errors in unit coordinates (1.0 = the whole design range); 'identified' = Laplace sd < 0.25 of the range\n")
     print(f"{'input':9s} {'median|err|':>11s} {'median sd':>10s} {'sd<0.25':>8s} {'|err|<2sd':>10s}   physical median error")
     for j, nm in enumerate(NAMES):
+        if nm in a.known:
+            print(f"{nm:9s} {'known':>11s}"); continue
         phys = (f"x{np.exp(np.median(np.abs(np.log(xh[:, j] / xt[:, j])))):.2f} (factor)" if ISLOG[j]
                 else f"{np.median(np.abs(xh[:, j] - xt[:, j])):.3g} (absolute)")
         print(f"{nm:9s} {np.median(np.abs(err[:, j])):11.3f} {np.median(sd[:, j]):10.3f} {np.mean(sd[:, j] < 0.25):8.2f} "
